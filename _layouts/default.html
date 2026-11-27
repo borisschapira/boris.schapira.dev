@@ -219,9 +219,11 @@ layout: microtypo
               {% unless forloop.first %}{% if forloop.last %} et{% else %},{% endif %} {% endunless %}<a class="npe" rel="me nofollow" href="{{ social.url }}">{{social.title}}</a>
             {%- endfor -%}.
             <br>
-            {{ "Site statique" | t: page.locale }} <a href="{{ "a-propos" | t:page.locale | prepend: page.baseurl | relative_url }}/site/">{{ "compilé par Jekyll, propulsé par Netlify et Cloudinary" | t: page.locale }}</a>.
+            {{ "Site statique" | t: page.locale }} <a href="{{ "a-propos" | t:page.locale | prepend: page.baseurl | relative_url }}/site/">{{ "compilé par Jekyll, hébergé par Alwaysdata" | t: page.locale }}</a>.
             <br>
-            <a class="npe" rel="me nofollow" href="{{ feed_url | prepend: page.baseurl | relative_url }}">{{ "Abonnez-vous au flux" | t: page.locale }}</a>
+            <a class="npe" rel="me nofollow" href="{{ feed_url | prepend: page.baseurl | relative_url }}">{{ "Abonnez-vous au flux" | t: page.locale }} "{%- if page.category -%}
+                {{ page.category | t: page.locale }}
+            {% endif %}({{ page.locale }})"</a>
           </p>
         </div>
       </footer>
