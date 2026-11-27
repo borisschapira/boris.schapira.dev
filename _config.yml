@@ -175,7 +175,6 @@ exclude:
   - "Gemfile"
   - "Gemfile.lock"
   - "LICENSE.md"
-  - "netlify.toml"
   - "README.md"
   - "Rakefile"
   - "tmp"
@@ -226,16 +225,9 @@ author:
   avatar: 'https://avatars.schapira.dev/boris/2023-peep.png'
   url: https://boris.schapira.dev/
   social:
-    - name: github
-      title: Github
-      url: https://github.com/borisschapira
     - name: linkedin
       title: LinkedIn
       url: 'https://linkedin.com/in/borisschapira'
-    - name: vutuv
-      title: "Vutuv"
-      nick: "@boris_schapira@vutuv.de"
-      url: https://vutuv.de/boris_schapira
     - name: mastodon
       title: "Mastodon (perso)"
       nick: "@borisschapira@framapiaf.org"
@@ -246,6 +238,16 @@ author:
       nick: "@boostmarks@hachyderm.io"
       cloudinary_x_offset: 98
       url: https://hachyderm.io/@boostmarks
+    - name: github
+      title: Github
+      url: https://github.com/borisschapira
+    - name: codeberg
+      title: Codeberg
+      url: https://codeberg.org/borisschapira
+    - name: vutuv
+      title: "Vutuv"
+      nick: "@boris_schapira@vutuv.de"
+      url: https://vutuv.de/boris_schapira
   feed: '/feed.xml'
   mailto: 'boris%40schapira.dev'
 
