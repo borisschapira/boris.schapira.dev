@@ -131,7 +131,7 @@ GEM
       commonmarker (~> 0.22)
     jekyll-include-cache (0.3.2)
       jekyll (>= 3.7, < 5.0)
-    jekyll-microtypo (2.1.1)
+    jekyll-microtypo (2.1.2)
       jekyll (>= 3.0, < 5.0)
     jekyll-sass-converter (3.1.0)
       sass-embedded (~> 1.75)
@@ -181,7 +181,7 @@ GEM
       afm (>= 0.2.1, < 2)
       hashery (~> 2.0)
       ttfunk
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     racc (1.8.1)
     rainbow (3.1.1)
     rake (13.4.2)
