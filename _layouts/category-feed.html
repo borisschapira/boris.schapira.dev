@@ -29,7 +29,16 @@ layout: null
       <dc:creator>{{ post.author.name | xml_escape }}</dc:creator>
       {% endif %}
       <description>{% capture post_content %}
-          {{ post.content }}{% unless page.hide_message %}
+          {% if post.content contains '<!-- more -->' %}
+      {{ post.excerpt }}
+      <a href="{%- if post.canonical and post.canonical_dismissed != true -%}
+          {{ post.canonical }}
+        {%- else -%}
+          {{ post.url | relative_url }}
+        {%- endif -%}">{{ "Lire la suite" | t: page.locale }}</a>
+    {% else %}
+      {{ post.content }}
+    {% endif %}{% unless page.hide_message %}
           <hr>
           <div style="font-style:italic">
               <p>
