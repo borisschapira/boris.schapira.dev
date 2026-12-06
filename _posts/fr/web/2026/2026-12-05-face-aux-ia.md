@@ -1,10 +1,21 @@
 ---
-title: "Face aux IA : l'art très humain de la friction utile"
+title: 'Face aux IA'
+subtitle: 'l’art très humain de la friction utile'
 canonical: 'https://www.24joursdeweb.fr/2026/face-aux-ia-l-art-tres-humain-de-la-friction-utile'
 canonical_title: '24 Jours de Web 2026'
+translations:
+    en: in-the-face-of-ai
 ---
 
 Votre entreprise propose des contenus ou des services sur le web ou sur mobile. Mais (il y a toujours un « mais »), les indicateurs métiers ne sont pas bons. Les utilisateur<span aria-hidden="true">·ices</span> ne font pas ce que vous voudriez. Ou pas comme vous le voudriez. Comment savoir ce qui cloche ? Vous avez besoin d’une analyse.
+
+<!-- more -->
+
+{% include canonical.html.liquid
+    locale=page.locale
+    title=page.canonical_title
+    canonical=page.canonical
+%}
 
 **Option 1 :** vous vous allongez sur un divan et vous videz votre sac (sincèrement, pensez-y, ça fait un bien fou).
 
@@ -14,7 +25,11 @@ Rien que d’y penser, c’est fatigant. Est-ce qu’on ne pourrait pas avoir le
 
 Mais à force de déléguer notre réflexion à des algorithmes qui ne cherchent que la moyenne statistique, on finit par produire un web uniformisé, sans âme et déconnecté du réel. Voyons pourquoi la friction humaine, l’empathie et le pas de côté stratégique restent notre meilleure assurance-vie face à l’automatisation.
 
-(image: professionnelle.png alt: "Mème : Anakin Skywalker dit « J'ai besoin d'une analyse UX ». Padme répond, sereine : « Réalisée par une professionnelle ». Anakin a un sourire flippant. Padmé, moins rassurée, dit : « Réalisée par une professionnelle, hein ? »." class: aligncenter)
+{% capture img_alt %}Mème : Anakin Skywalker dit « J'ai besoin d'une analyse UX ». Padme répond, sereine : « Réalisée par une professionnelle ». Anakin a un sourire flippant. Padmé, moins rassurée, dit : « Réalisée par une professionnelle, hein ? ».{% endcapture %}{% include rwd-image.html.liquid
+path="/assets/images/web/2026-12-05/professionnelle.png"
+alt=img_alt
+caption=img_caption
+%}
 
 ## Un long _jour de semaine_ de fiançailles
 
@@ -32,19 +47,23 @@ Prenons un exemple. Vous pensez qu’une réorganisation du menu de votre site e
 - Cherche-t-on à maximiser le chiffre d’affaires, le panier moyen, le nombre d’articles par commande ou la fréquence d’achat sur un an ?
 - Avez-vous des objectifs de croissance sur des catégories qui végètent aujourd’hui, mais que vous voulez mettre en avant demain ?
 
-Votre analyste cherche à comprendre ce qui motive votre demande. Mais aussi à définir ce qui fera que l’analyse sera jugée utile à l’arrivée. Personne n’a envie de bosser des semaines pour produire un rapport qui finira au fond d’un tiroir. Vous voulez des réponses ; votre analyste veut s’assurer que vous êtes prêt<span aria-hidden="true">·e</span> à les entendre et à en faire quelque chose.
+Votre analyste cherche à comprendre ce qui motive votre demande. Mais aussi à définir **ce qui fera que l’analyse sera jugée utile à l’arrivée**. Personne n’a envie de bosser des semaines pour produire un rapport qui finira au fond d’un tiroir. Vous voulez des réponses ; votre analyste veut s’assurer que vous êtes prêt<span aria-hidden="true">·e</span> à les entendre et à en faire quelque chose.
 
 Tout le monde est d’accord sur le cadre ? Parfait, on démarre.
 
 Non, je rigole. En vérité, le cadrage ne s’arrête jamais. Une analyse, c’est comme une bonne piste de ski : si c’est une ligne droite, on va trop vite, on ne contrôle plus rien et paf, ça fait des Chocapic.
 
-(image: 0-jour.png alt: "Mème : dans une usine, un homme blasé s'apprête à remplacer le zéro par un autre zéro dans la phrase « zéro jours sans poser une nouvelle question concernant le cadre de l'analyse »." class: aligncenter)
+{% capture img_alt %}Mème : dans une usine, un homme blasé s'apprête à remplacer le zéro par un autre zéro dans la phrase « zéro jours sans poser une nouvelle question concernant le cadre de l'analyse ».{% endcapture %}{% include rwd-image.html.liquid
+path="/assets/images/web/2026-12-05/0-jour.png"
+alt=img_alt
+caption=img_caption
+%}
 
 En cours de route, la donnée résiste. Elle bouscule les intuitions et révèle des anomalies. Vous allez donc échanger plusieurs fois avec votre analyste. Il ou elle testera des hypothèses, vous en jetterez certaines et vous négocierez ensemble des arbitrages pour ne pas confondre une simple corrélation statistique avec une vraie causalité métier.
 
 Vient enfin le moment de la restitution et de son Graal : un <i lang="en">Executive Summary</i>.
 
-Vous êtes venu<span aria-hidden="true">·e</span> pour ça. Une page unique (parfois une seule diapo) qui concentre la substantifique moelle de dizaines d’heures d’enquête. Ce qu’on a trouvé, ce qu’il faut retenir et quoi faire lundi matin.
+Vous êtes venu<span aria-hidden="true">·e</span> pour ça. Une page unique (parfois une seule diapo d’une présentation) qui concentre la substantifique moelle de dizaines d’heures d’enquête. Ce qu’on a trouvé, ce qu’il faut retenir et quoi faire lundi matin.
 
 Tout ça pour ça. C’était un peu long, non ?
 
@@ -62,9 +81,13 @@ Et vous savez quoi ? Le résultat est, dans l’écrasante majorité des cas, c
 
 Je ne vais pas vous dire que ça ne change rien à ma vie : ça bouleverse complètement la valeur que les gens accordent à mon travail. Pourtant, je suis toujours là. Pourquoi ?
 
-(image: fine.png alt: "Mème : à gauche, un lapin au milieu d'un appartement en feu, avec pour légende « Mon métier est remplacé par des agents automatisés. », est serein sur son tabouret ; à droite, le lapin dit « Tout va bien. » en souriant, avec pour légende « Moi »." class: aligncenter)
+{% capture img_alt %}Mème : à gauche, un lapin au milieu d'un appartement en feu, avec pour légende « Mon métier est remplacé par des agents automatisés. », est serein sur son tabouret ; à droite, le lapin dit « Tout va bien. » en souriant, avec pour légende « Moi ».{% endcapture %}{% include rwd-image.html.liquid
+path="/assets/images/web/2026-12-05/fine.png"
+alt=img_alt
+caption=img_caption
+%}
 
-Petit détour par le cinéma avec un film que j’adore : « Le Prestige », de Christopher Nolan. On y suit deux prestidigitateurs qui rivalisent d’ingéniosité pour devenir le <i><abbr title="Greatest Of All Time" lang="en">GOAT</abbr></i> de leur époque. Pour réussir, chaque tour doit respecter trois étapes :
+Petit détour par le cinéma avec un film que j’adore : « Le Prestige », de Christopher Nolan. On y suit deux prestidigitateurs qui rivalisent d’ingéniosité pour devenir le <i lang="en">GOAT</i> (<i lang="en">Greatest Of All Time</i>) de leur époque. Pour réussir, chaque tour doit respecter trois étapes :
 
 - **Le pacte (ou la promesse) :** le magicien montre un objet ordinaire (un chapeau, une pièce, une carte) et invite le public à vérifier qu’il n’y a pas de trucage. On pose la normalité.
 - **L’effet (ou la transformation) :** l’extraordinaire se produit. L’objet disparaît, change de forme ou se téléporte.
@@ -94,7 +117,9 @@ Reste que cet assistant pose deux problèmes majeurs dans la relation de travail
 
 Moi, je n’ai pas ce problème. Il m’arrive régulièrement de dire à mes clients que leurs questions ne sont pas les bonnes. Ce n’est jamais confortable. Je mets ma crédibilité sur la table, je prends le risque de la friction, parfois même du franc désaccord. Suis-je sûr de moi à 100 % ? Jamais. Mais c’est précisément cette prise de risque qui crée la confiance : mes commanditaires savent que je ne suis pas là pour leur cirer les pompes mais pour les aider à prendre de meilleures décisions.
 
-**Ensuite, le chemin parcouru ensemble.** Par le pouvoir qui m’est conféré (après tout, vous avez tenu jusqu’ici), je ressors ma blague du début mêlant analyse de données et psychanalyse. Croiriez-vous un ou une psy qui vous dirait, dès la cinquième minute de la première séance, que votre auto-sabotage amoureux est un mécanisme d’évitement expérientiel dicté par un schéma précoce d’attachement insécure à des loyautés familiales invisibles ? Probablement pas. Sauf si vous avez déjà fait dix ans de thérapie, auquel cas vous savez qu’il ou elle vise juste. Le problème n’est pas le diagnostic, c’est le trajet pour y arriver. Pour qu’une recommandation soit acceptée et suivie d’effet, toutes les parties doivent y avoir mis <strike>des larmes et du sang</strike> du temps et de l’engagement.
+**Ensuite, le chemin parcouru ensemble.** Par le pouvoir qui m’est conféré (après tout, vous avez tenu jusqu’ici), je ressors ma blague du début mêlant analyse de données et psychanalyse. Croiriez-vous un ou une psy qui vous dirait, dès la cinquième minute de la première séance, que votre auto-sabotage amoureux est un _mécanisme d’évitement expérientiel dicté par un schéma précoce d’attachement insécure à des loyautés familiales invisibles_ ? Probablement pas. Sauf si vous avez déjà fait dix ans de thérapie, auquel cas vous savez qu’il ou elle vise juste.
+
+Le problème n’est pas le diagnostic, c’est le trajet pour y arriver. Pour qu’une recommandation soit acceptée et suivie d’effet, toutes les parties doivent y avoir mis <strike>des larmes et du sang</strike> du temps et de l’engagement.
 
 Mon rôle, c’est d’être cette friction utile. Cette personne un peu pénible qui pose trop de questions et oblige ses interlocuteur<span aria-hidden="true">·ices</span> à réfléchir. Cela me permet de bien faire mon travail et ça leur permet de s’approprier les résultats que nous construisons ensemble.
 
@@ -104,12 +129,12 @@ Je fais un peu le fanfaron, mais la vérité, c’est que je ne sais pas combien
 
 Et puis, j’entends partout que produire avec l’IA « ne coûte plus rien ». La formule est pratique, même si elle est fausse.
 
-Ce coût, nous le payons tous<span aria-hidden="true">·tes</span>. 
+Ce coût, nous le payons tous<span aria-hidden="true">·tes</span>.
 
-- En emplois détruits ou précarisés ; 
-- en prédation massive d’énergie, d’eau, de terres agricoles et de minerais ; 
-- en reproduction industrielle de nos pires biais sociétaux ; 
-- en déploiement d’une nouvelle forme de prolétariat, voire d’esclavagisme, notamment dans les pays pauvres et les anciennes colonies ; 
+- En emplois détruits ou précarisés ;
+- en prédation massive d’énergie, d’eau, de terres agricoles et de minerais ;
+- en reproduction industrielle de nos pires biais sociétaux ;
+- en déploiement d’une nouvelle forme de prolétariat, voire d’esclavagisme, notamment dans les pays pauvres et les anciennes colonies ;
 - en intégrations militaires irresponsables ;
 - en pertes cognitives ;
 - en surveillance généralisée pour aspirer toujours plus de données ;
@@ -117,9 +142,13 @@ Ce coût, nous le payons tous<span aria-hidden="true">·tes</span>.
 
 J’en passe et des pires : même en subvocalisant, je n’ai plus assez de souffle. Une technologie n'est jamais **uniquement** un outil.
 
-(image: left-exit.png alt: "Mème : sur l'autoroute, un panneau indique « Faire vivre des êtres humains » tout droit et « Brûler la planète » sur la sortie à droite. Une voiture taguée « Le numérique » fait un dérapage pour prendre la sortie." class: aligncenter)
+{% capture img_alt %}Mème : sur l'autoroute, un panneau indique « Faire vivre des êtres humains » tout droit et « Brûler la planète » sur la sortie à droite. Une voiture taguée « Le numérique » fait un dérapage pour prendre la sortie.{% endcapture %}{% include rwd-image.html.liquid
+path="/assets/images/web/2026-12-05/left-exit.png"
+alt=img_alt
+caption=img_caption
+%}
 
-Beaucoup sont prêts à « payer » cette facture (surtout quand elle en impacte d'autres). Singulièrement aux postes de décision. Dès lors qu’une organisation ignore ces externalités négatives, utiliser l’IA générative n’est plus perçu comme coûteux. Sur le bilan comptable, ce n’est qu’une licence logicielle. Un coût fixe, indolore et, idéalement, prévisible par contrat.
+Beaucoup sont prêts à « payer » cette facture (surtout quand elle en impacte d'autres). Singulièrement aux postes de décision. Dès lors qu’une organisation ignore ces externalités négatives, utiliser l’IA générative n’est plus perçu comme coûteux. Sur le bilan comptable, ce n’est qu’une licence logicielle. Un coût fixe et indolore (même si de moins en moins) et, idéalement, prévisible par contrat.
 
 Et cette illusion comptable bouleverse à la fois notre état psychologique et notre façon de fabriquer le web.
 
@@ -127,7 +156,7 @@ Il y a encore quelques années, concevoir un produit numérique suivait une bouc
 
 Bien sûr, l’A/B testing permettait déjà d’arbitrer entre deux variantes d’une page. Mais même chez mes clients cotés en bourse, rares étaient les équipes capables de mener des dizaines de tests en parallèle. Concevoir une variante, l’intégrer proprement et vérifier la significativité statistique demandait de vrais moyens et de longues négociations.
 
-Aujourd’hui, générer une variante d’interface, injecter un script et analyser les retours prend quelques secondes aux équipes bien outillées. Le garde-fou financier a sauté. Les organisations ont l’impression grisante de pouvoir tout tester à la volée, dans des boucles entièrement automatisées, sans la moindre intervention humaine.
+Aujourd’hui, générer une variante d’interface, injecter un script et analyser les retours prend quelques secondes aux équipes bien outillées. Le garde-fou financier a sauté. Les organisations ont l’impression grisante de pouvoir tout tester à la volée, dans des boucles entièrement automatisées, en minimisant l’intervention humaine.
 
 La force brute au service de l’expérience utilisateur.
 
@@ -146,13 +175,13 @@ Avec l’optimisation automatisée, nous passons notre temps à grimper la même
 
 Le premier angle mort, c’est la matérialité de nos frustrations quotidiennes.
 
-Prenez les configurateurs en ligne. Que vous personnalisiez un vélo, une cuisine ou une paire de baskets, le principe est génial. Vous passez vingt minutes sur votre téléphone dans le métro à tester des couleurs et des options. 
+Prenez les configurateurs en ligne. Que vous personnalisiez un vélo, une cuisine ou une paire de baskets, le principe est génial. Vous passez vingt minutes sur votre téléphone dans le métro à tester des couleurs et des options.
 
-Votre station approche. Vous voulez garder votre création sous le coude pour la montrer le soir à la maison. Et là, bim : le mur. Impossible de sauvegarder quoi que ce soit sans créer un compte, inventer un mot de passe avec une majuscule et un caractère spécial et cocher trois cases de consentement marketing. 
+Votre station approche. Vous voulez garder votre création sous le coude pour la montrer le soir à la maison. Et là, bim : le mur. Impossible de sauvegarder quoi que ce soit sans créer un compte, inventer un mot de passe avec une majuscule et un caractère spécial et cocher trois cases de consentement marketing.
 
 Résultat : vous fermez l’onglet. Fin de l’histoire (enfin sauf pour Élie, qui doit être en train d'imaginer une nouvelle règle liée à la sauvegarde dans Opquast).
 
-Que voit un agent d’analyse branché sur vos outils ?
+Que _voit_ un agent d’analyse branché sur vos outils ?
 
 Ça constate une chute de conversion à la dernière étape. Fidèle à ses modèles statistiques, ça va vous recommander les recettes habituelles du marché : ajouter un bouton « Continuer avec Google », afficher une pop-up avec 5 % de réduction pour forcer l’inscription ou envoyer une relance par mail.
 
@@ -176,7 +205,11 @@ Reprenons notre configurateur. Imaginez que vous vouliez monter en gamme et doub
 
 Est-ce que ça correspond à votre clientèle ? Qui a fait l’étude de marché ? Qui a parlé aux vrais acheteur<span aria-hidden="true">·euses</span> ? Personne. L’agent a juste recraché la moyenne statistique des sites de luxe. Ça a l’air convaincant parce que c’est familier. Mais familier ne veut pas dire juste.
 
-(image: utilisateurs.png alt: "Mème : le méchant Gru fait un plan. Il est très exalté et sûr de lui sur les trois premières images où son plan est : « 1. Proposer une expérience utilisateur », « 2. L'optimiser à fond » et « 3. Mais c'était pas les bons utilisateurs ». Sur la quatrième image, il devient soudain très incertain et penaud devant « 3. Mais c'était pas les bons utilisateurs »." class: aligncenter)
+{% capture img_alt %}Mème : le méchant Gru fait un plan. Il est très exalté et sûr de lui sur les trois premières images où son plan est : « 1. Proposer une expérience utilisateur », « 2. L'optimiser à fond » et « 3. Mais c'était pas les bons utilisateurs ». Sur la quatrième image, il devient soudain très incertain et penaud devant « 3. Mais c'était pas les bons utilisateurs ».{% endcapture %}{% include rwd-image.html.liquid
+path="/assets/images/web/2026-12-05/utilisateurs.png"
+alt=img_alt
+caption=img_caption
+%}
 
 Même constat dans les services publics. Sur quel <span lang="en">benchmark</span> un agent IA peut-il s’appuyer pour refondre l’accès à une aide sociale ? Il n’y a pas de modèle standard à copier. Il n’y a que des situations humaines complexes, des publics fragiles et des cadres réglementaires mouvants. Ça peut optimiser le temps de chargement d’un formulaire, mais ça ne comprendra jamais l’enjeu social qui se joue derrière l’écran.
 
