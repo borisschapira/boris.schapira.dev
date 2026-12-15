@@ -38,4 +38,4 @@ Please note that this bookmarklet should work widely, not just on Netflix. One c
 
 I tested on Firefox and Chrome, latest versions, on Mac. I will not go any further, nor will I provide support. Consider this snippet of code as being under [WTFPL license](https://en.wikipedia.org/wiki/WTFPL).
 
-<ins datetime="2019-04-18">In a hurry? There is also a bookmark to [speed up your Netflix video](/notes/2019-04-bookmark-netflix-speed/) ?</ins>
+<ins class="bloc" datetime="2019-04-18">In a hurry? There is also a bookmark to [speed up your Netflix video](/notes/2019-04-bookmark-netflix-speed/) ?</ins>

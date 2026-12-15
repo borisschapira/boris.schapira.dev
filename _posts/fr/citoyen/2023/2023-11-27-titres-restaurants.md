@@ -35,4 +35,4 @@ Mais pour ça, il faudrait que les salarié·es et les citoyen·nes se mobilisen
 
 ---
 
-<ins datetime="2026-12-15">Nouvelle innovation que je découvre : on peut faire don de nos Titres Restaurants à des associations caritatives comme le Secours Populaire. C'est une manière de rediriger ces titres vers ceux qui en ont encore plus besoin. Une solidarité de proximité entre les travailleureuses, dont beaucoup sont précaires, et les gens qui sont encore plus en difficulté. Et pendant ce temps-là, toujours pas de taxe Zucman.</ins>
+<ins class="bloc" datetime="2026-12-15">Nouvelle innovation que je découvre : on peut faire don de nos Titres Restaurants à des associations caritatives comme le Secours Populaire. C'est une manière de rediriger ces titres vers ceux qui en ont encore plus besoin. Une solidarité de proximité entre les travailleureuses, dont beaucoup sont précaires, et les gens qui sont encore plus en difficulté. Et pendant ce temps-là, toujours pas de taxe Zucman.</ins>

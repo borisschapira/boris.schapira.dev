@@ -39,4 +39,4 @@ Notez que cela doit marcher un peu partout, pas que sur Netflix. Un clic sur le 
 
 J'ai testé sur Firefox et Chrome, dernières versions, sur Mac. Je n'irai pas plus loin et n'assurerai pas le support ; considérez ce petit bout de code comme étant sous [licence WTFPL](https://fr.wikipedia.org/wiki/WTFPL).
 
-<ins datetime="2019-04-18">Pressé·e ? Il y a aussi un bookmark pour [accélerer votre vidéo Netflix](/notes/2019-04-bookmark-netflix-vitesse/) ?</ins>
+<ins class="bloc" datetime="2019-04-18">Pressé·e ? Il y a aussi un bookmark pour [accélerer votre vidéo Netflix](/notes/2019-04-bookmark-netflix-vitesse/) ?</ins>

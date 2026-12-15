@@ -87,7 +87,7 @@ On reproduit le modèle de sous-traitance de l'industrie textile, dans des propo
 
 [^aicolonialism]: "[AI Colonialism](https://www.technologyreview.com/supertopic/ai-colonialism-supertopic)", MIT Technology Review
 
-<ins datetime="2023-02-24">Je parle de toxicité du modèle, pas écologique. En termes d'impact écologique, l'industrie textile est difficile à dépasser.</ins>
+<ins class="bloc" datetime="2023-02-24">Je parle de toxicité du modèle, pas écologique. En termes d'impact écologique, l'industrie textile est difficile à dépasser.</ins>
 
 ### Dilution de la responsabilité (voire suppression)
 
