@@ -17,7 +17,7 @@ group :jekyll_plugins do
   gem 'jekyll-cloudinary'
   gem 'jekyll-commonmark'
   gem 'jekyll-include-cache'
-  gem 'jekyll-microtypo'
+  gem 'jekyll-microtypo', git: 'https://github.com/borisschapira/jekyll-microtypo.git', branch: 'master'
   gem 'jekyll-paginate-v2', git: 'https://github.com/borisschapira/jekyll-paginate-v2.git', branch: 'default-values'
   # gem 'jekyll-paginate-v2', github: 'sverrirs/jekyll-paginate-v2'
   gem 'jekyll-sitemap'
